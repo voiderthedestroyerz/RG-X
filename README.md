@@ -6,5 +6,8 @@ V2 - Rewritten version by AI
 V3 - Written by both
 V4 - Written by both
 
+# ARG-X 
+ARG-X V1 is fully vibecoded,and V2 is based on RG-X.
+Warning:Those may hurt your eyes,execute at your own risk and responsability.
 
 **Note:AI will contribute at development**
